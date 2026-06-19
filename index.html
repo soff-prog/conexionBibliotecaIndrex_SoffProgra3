@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Biblioteca API</h1>
+
+<!-- ======== LIBROS ======== -->
+<h2>Libros</h2>
+
+<!-- Crear -->
+<h3>Crear Libro</h3>
+<input type="text" id="libro-titulo" placeholder="Título"><br>
+<input type="text" id="libro-categoria" placeholder="Categoría"><br>
+<select id="libro-disponible">
+    <option value="true">Disponible</option>
+    <option value="false">No disponible</option>
+</select><br>
+<button onclick="crearLibro()">Crear</button>
+<p id="msg-libro-crear"></p>
+
+<!-- Buscar -->
+<h3>Buscar Libro por ID</h3>
+<input type="number" id="libro-id" placeholder="ID">
+<button onclick="buscarLibroPorId()">Buscar</button>
+<pre id="msg-libro-buscar"></pre>
+
+<!-- Actualizar -->
+<h3>Actualizar Libro</h3>
+<input type="number" id="libro-upd-id" placeholder="ID a actualizar"><br>
+<input type="text" id="libro-upd-titulo" placeholder="Nuevo título"><br>
+<input type="text" id="libro-upd-categoria" placeholder="Nueva categoría"><br>
+<select id="libro-upd-disponible">
+    <option value="true">Disponible</option>
+    <option value="false">No disponible</option>
+</select><br>
+<button onclick="actualizarLibro()">Actualizar</button>
+<p id="msg-libro-actualizar"></p>
+
+<!-- Eliminar -->
+<h3>Eliminar Libro</h3>
+<input type="number" id="libro-del-id" placeholder="ID a eliminar">
+<button onclick="eliminarLibro()">Eliminar</button>
+<p id="msg-libro-eliminar"></p>
+
+<!-- Lista -->
+<h3>Lista de Libros</h3>
+<button onclick="cargarLibros()">Cargar lista</button>
+<pre id="msg-libro-lista"></pre>
+
+<hr>
+
+<!-- ======== AUTORES ======== -->
+<h2>Autores</h2>
+
+<h3>Crear Autor</h3>
+<input type="text" id="autor-nombre" placeholder="Nombre"><br>
+<input type="text" id="autor-nacionalidad" placeholder="Nacionalidad"><br>
+<textarea id="autor-biografia" placeholder="Biografía"></textarea><br>
+<button onclick="crearAutor()">Crear</button>
+<p id="msg-autor-crear"></p>
+
+<h3>Buscar Autor por ID</h3>
+<input type="number" id="autor-id" placeholder="ID">
+<button onclick="buscarAutorPorId()">Buscar</button>
+<pre id="msg-autor-buscar"></pre>
+
+<h3>Lista de Autores</h3>
+<button onclick="cargarAutores()">Cargar lista</button>
+<pre id="msg-autor-lista"></pre>
+
+<hr>
+
+<!-- ======== USUARIOS ======== -->
+<h2>Usuarios</h2>
+
+<h3>Crear Usuario</h3>
+<input type="text" id="usuario-nombre" placeholder="Nombre"><br>
+<input type="email" id="usuario-correo" placeholder="Correo"><br>
+<input type="text" id="usuario-membresia" placeholder="Membresía"><br>
+<button onclick="crearUsuario()">Crear</button>
+<p id="msg-usuario-crear"></p>
+
+<h3>Buscar Usuario por ID</h3>
+<input type="number" id="usuario-id" placeholder="ID">
+<button onclick="buscarUsuarioPorId()">Buscar</button>
+<pre id="msg-usuario-buscar"></pre>
+
+<h3>Lista de Usuarios</h3>
+<button onclick="cargarUsuarios()">Cargar lista</button>
+<pre id="msg-usuario-lista"></pre>
+
+<hr>
+
+<!-- ======== PRÉSTAMOS ======== -->
+<h2>Préstamos</h2>
+
+<h3>Crear Préstamo</h3>
+<input type="number" id="prestamo-usuario" placeholder="ID Usuario"><br>
+<input type="number" id="prestamo-libro" placeholder="ID Libro"><br>
+<input type="text" id="prestamo-estado" placeholder="Estado"><br>
+<input type="date" id="prestamo-fechaInicio"><br>
+<input type="date" id="prestamo-fechaDevolucion"><br>
+<button onclick="crearPrestamo()">Crear</button>
+<p id="msg-prestamo-crear"></p>
+
+<h3>Buscar Préstamo por ID</h3>
+<input type="number" id="prestamo-id" placeholder="ID">
+<button onclick="buscarPrestamoPorId()">Buscar</button>
+<pre id="msg-prestamo-buscar"></pre>
+
+<h3>Lista de Préstamos</h3>
+<button onclick="cargarPrestamos()">Cargar lista</button>
+<pre id="msg-prestamo-lista"></pre>
+
+<script src="app.js"></script>
+</body>
+</html>
